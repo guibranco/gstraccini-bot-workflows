@@ -82,7 +82,7 @@ jobs:
           fi
 
       - name: Read outdated.log
-        uses: guibranco/github-file-reader-action-v2@8ac686317423e7fa58425009085581e0b896f449 # v2.3.118
+        uses: guibranco/github-file-reader-action-v2@d616a2a002ade165d8207148047ba75bc7fadec1 # v2.3.119
         if: always()
         id: log
         with:
@@ -117,7 +117,7 @@ jobs:
           fi
 
       - name: Read upgrade.log
-        uses: guibranco/github-file-reader-action-v2@8ac686317423e7fa58425009085581e0b896f449 # v2.3.118
+        uses: guibranco/github-file-reader-action-v2@d616a2a002ade165d8207148047ba75bc7fadec1 # v2.3.119
         if: always()
         id: upgrade_log
         with:
