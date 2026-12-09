@@ -262,7 +262,7 @@ jobs:
           dotnet csharpier check . >> ../csharpier.log 2>&1
 
       - name: Read csharpier.log
-        uses: guibranco/github-file-reader-action-v2@d616a2a002ade165d8207148047ba75bc7fadec1 # v2.3.119
+        uses: guibranco/github-file-reader-action-v2@cfb53f8919ff01f873d2d8d2b6c94db59c6a842d # v2.3.120
         id: log
         with:
           path: csharpier.log
